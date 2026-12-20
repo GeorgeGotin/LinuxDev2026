@@ -1,0 +1,12 @@
+AC_INIT([libbuf], [1.0])
+AM_INIT_AUTOMAKE([foreign])
+AC_CONFIG_SRCDIR([buf.c])
+AC_CONFIG_MACRO_DIRS([m4])
+
+AC_PROG_CC
+LT_INIT([disable-static])
+
+PKG_CHECK_MODULES([CHECK], [check])
+
+AC_CONFIG_FILES([Makefile])
+AC_OUTPUT
