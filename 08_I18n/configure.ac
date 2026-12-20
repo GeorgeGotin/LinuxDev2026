@@ -1,0 +1,14 @@
+AC_INIT([guesser], [1.0])
+AC_CONFIG_SRCDIR([guesser.c])
+AC_CONFIG_AUX_DIR([build-aux])
+AC_CONFIG_MACRO_DIRS([m4])
+AM_INIT_AUTOMAKE([foreign])
+AC_CONFIG_HEADERS([config.h])
+
+AC_PROG_CC
+
+AM_GNU_GETTEXT([external])
+AM_GNU_GETTEXT_REQUIRE_VERSION([0.21])
+
+AC_CONFIG_FILES([Makefile po/Makefile.in])
+AC_OUTPUT

@@ -1,0 +1,60 @@
+# Russian translations for guesser package
+# Английские переводы для пакета guesser.
+# Copyright (C) 2026 THE guesser'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the guesser package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: guesser 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 17:13+0300\n"
+"PO-Revision-Date: 2026-12-17 16:50+0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: guesser.c:19
+#, c-format
+msgid "Hello, I'm here to guess your number. Think of one between 1 and 100.\n"
+msgstr "Привет! Я здесь, чтобы угадать твоё число. Загадай одно от 1 до 100.\n"
+
+#: guesser.c:22
+#, c-format
+msgid "Is your number greater than %d? %s/%s\n"
+msgstr "твоё число больше %d? %s/%s\n"
+
+#: guesser.c:22
+msgid "Yes"
+msgstr "Да"
+
+#: guesser.c:22
+msgid "No"
+msgstr "Нет"
+
+#: guesser.c:24
+msgid "Yes\n"
+msgstr "Да\n"
+
+#: guesser.c:26
+msgid "No\n"
+msgstr "Нет\n"
+
+#: guesser.c:29
+msgid "Invalid answer."
+msgstr "Неверный ввод"
+
+#: guesser.c:32
+#, c-format
+msgid "Noooo, I haven't finished yet!!!\n"
+msgstr "Неееет, я ещё не закончил!!!\n"
+
+#: guesser.c:36
+#, c-format
+msgid "Your number is %d!\n"
+msgstr "Твоё число %d!\n"
