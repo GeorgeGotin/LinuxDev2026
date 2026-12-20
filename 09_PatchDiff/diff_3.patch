@@ -1,0 +1,46 @@
+--- maze_2.c	2026-12-18 01:28:39.657577598 +0300
++++ maze_3.c	2026-12-18 01:28:55.799369064 +0300
+@@ -1,12 +1,11 @@
+ #include <stdio.h>
+ #include <string.h>
+ #include <stdlib.h>
+-#include <time.h>
+ 
+ char *
+-generate_maze(int S, char room, char wall)
++generate_maze(int S, char room, char wall, unsigned int seed)
+ {
+-    srand(time(NULL));
++    srand(seed);
+     char *maze = calloc((2 * S + 1) * (2 * S + 1), sizeof(char));
+     if (!maze) {
+         return NULL;
+@@ -71,20 +70,22 @@
+ int
+ main(int argc, char **argv)
+ {
+-    if (argc < 3) {
++    if (argc < 4) {
+         return 1;
+     }
++    unsigned int seed;
++    seed = (unsigned) atoi(argv[1]);
+     char room, wall;
+-    if (strlen(argv[1]) < 2) {
++    if (strlen(argv[2]) < 2) {
+         return 1;
+     }
+-    room = argv[1][0];
+-    wall = argv[1][1];
++    room = argv[2][0];
++    wall = argv[2][1];
+     int S;
+-    if ((S = atoi(argv[2])) <= 0) {
++    if ((S = atoi(argv[3])) <= 0) {
+         return 1;
+     }
+-    char *maze = generate_maze(S, room, wall);
++    char *maze = generate_maze(S, room, wall, seed);
+     if (!maze) {
+         return 1;
+     }

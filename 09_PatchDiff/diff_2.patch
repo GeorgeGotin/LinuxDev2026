@@ -1,0 +1,49 @@
+--- maze_1.c	2026-12-18 01:44:16.219179256 +0300
++++ maze_2.c	2026-12-18 01:28:39.657577598 +0300
+@@ -3,11 +3,8 @@
+ #include <stdlib.h>
+ #include <time.h>
+ 
+-char wall = '#';
+-char room = '.';
+-
+ char *
+-generate_maze(int S)
++generate_maze(int S, char room, char wall)
+ {
+     srand(time(NULL));
+     char *maze = calloc((2 * S + 1) * (2 * S + 1), sizeof(char));
+@@ -23,8 +20,8 @@
+     int top = 0, bottom = 0;
+     stack[top][0] = 0;
+     stack[top][1] = 0;
+-    top += 1;
+     maze[(2 * S + 1) + 1] = room;
++    top += 1;
+     while (top > bottom) {
+         int x = -1, y = -1, idx = 0;
+         while (x == -1 && y == -1) {
+@@ -74,14 +71,20 @@
+ int
+ main(int argc, char **argv)
+ {
+-    if (argc < 2) {
++    if (argc < 3) {
++        return 1;
++    }
++    char room, wall;
++    if (strlen(argv[1]) < 2) {
+         return 1;
+     }
++    room = argv[1][0];
++    wall = argv[1][1];
+     int S;
+-    if ((S = atoi(argv[1])) <= 0) {
++    if ((S = atoi(argv[2])) <= 0) {
+         return 1;
+     }
+-    char *maze = generate_maze(S);
++    char *maze = generate_maze(S, room, wall);
+     if (!maze) {
+         return 1;
+     }
