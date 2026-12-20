@@ -9,18 +9,17 @@ Summary:        something
 
 BuildRequires:  libncursesw-devel
 
-
 %description
 Show file in window
 
 %prep
-%setup
+%setup -c
 
 %build
 make
 
 %install
-make DESTDIR=%buildroot%_bindir/%name install
+make DESTDIR="%{buildroot}" install
 
 %files
-%_bindir/%name
+%{_bindir}/Show
