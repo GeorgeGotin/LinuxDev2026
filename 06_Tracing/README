@@ -1,0 +1,18 @@
+move
+Usage: move infile outfile
+Moves infile to outfile with removing infile
+
+safemove
+Usage: mosafemoveve infile outfile
+Moves infile to outfile without removing infile if PROTECT is in name
+
+Both shares errors:
+1 - wrong usage
+2 - error with opening infile
+4 - error with opening outfile
+8 - error with writing to outfile
+16 - error with closing outfile
+32 - error with closing infile
+64 - error with removing infile
+
+errors can be combined with binary or ( | )

@@ -1,0 +1,3 @@
+#!/bin/sh
+export LD_PRELOAD=/usr/lib64/linuxdev-safemove/libprotect.so
+exec /usr/bin/move "$@"
