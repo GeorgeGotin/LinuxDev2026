@@ -5,7 +5,7 @@ Show: Show.c
 
 
 install: Show
-	install -D $< $(DESTDIR)/$< 
+	install -D "$<" "$(DESTDIR)/usr/bin/$<"
 
 clean:
 	rm -f *~ *.o Show a.out
